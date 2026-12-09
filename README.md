@@ -14,7 +14,7 @@
 
 ### Currently
 
-- Researching **mixed-precision SVD and matrix multiplication** for GPU and massively parallel hardware (CUDA, ROCm, oneAPI) in the **CSAIL Julia Lab**
+- Currently researching **mixed-precision GEMM, SYMM, and TRMM** for GPU and massively parallel hardware (CUDA, ROCm, oneAPI) in the **CSAIL Julia Lab**
 - Building **tensor-prediction models and numerical solvers** for anisotropic metamaterials in the **Boriskina Group** (META Lab)
 - Writing safety-critical embedded C/C++ for a CubeSat on the **MIT Satellite Team** using NASA's F Prime
 - Building ETL and ML pipelines as a **Data Analyst & Engineer at Capital One**
