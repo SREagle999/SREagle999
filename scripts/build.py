@@ -56,7 +56,7 @@ def header(c):
 # ----------------------------------------------------------------- about
 ABOUT_USER = "gabe@mit"
 ABOUT = [
-    ("education", "MIT, B.S. Mathematics with Computing, May 2030"),
+    ("education", "MIT, B.S. Mathematics with Computing, in progress"),
     ("research", "CSAIL Julia Lab  +  Boriskina Group (META Lab)"),
     ("focus", "numerical linear algebra, GPU computing, scientific ML"),
     ("systems", "MIT Satellite Team, NASA F Prime, embedded C/C++"),
