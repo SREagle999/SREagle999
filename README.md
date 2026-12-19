@@ -15,10 +15,9 @@
 ### Currently
 
 - Researching **mixed-precision GEMM, SYMM, and TRMM** for GPU and massively parallel hardware (CUDA, ROCm, oneAPI) in the **CSAIL Julia Lab**, implementing them in a fork of [NextLA.jl](https://github.com/SREagle999/NextLA.jl)
-- Building **tensor-prediction models and numerical solvers** for anisotropic metamaterials in the **Boriskina Group** (META Lab)
 - Writing safety-critical embedded C/C++ for a CubeSat on the **MIT Satellite Team** using NASA's F Prime
-- Building ETL and ML pipelines as a **Data Scientist at Capital One**
-- Studying graduate Deep Learning, Low-Level Programming, Theory of Computation, and Topology
+- Building the leading edge of **Capital One's** AI architecture for credit/loan risk management and decisioning (company GitHub acct)
+- Studying graduate MIT AI/math coursework + theoretical/practical CS
 
 ### Featured
 
