@@ -60,10 +60,9 @@ ABOUT = [
     ("research", "CSAIL Julia Lab  +  Boriskina Group (META Lab)"),
     ("focus", "numerical linear algebra, GPU computing, scientific ML"),
     ("systems", "MIT Satellite Team, NASA F Prime, embedded C/C++"),
-    ("industry", "Data Scientist, Capital One"),
+    ("industry", "Data Scientist @Capital One"),
     ("languages", "Python, C++, C, Julia, SQL, TypeScript, MATLAB"),
     ("tools", "PyTorch, CUDA, OpenCV, FastAPI, Elasticsearch, AWS"),
-    ("recognition", "HackMIT 2026 2nd place (team), AFROTC scholar, National Merit"),
 ]
 
 
