@@ -25,16 +25,6 @@
 <a href="https://github.com/SREagle999/metalab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-metalab-dark.svg"><img alt="META Lab, Boriskina Group: tensor-prediction models and numerical solvers for hyperbolic metamaterials." src="assets/card-metalab-light.svg" width="49%"></picture></a>
 <a href="https://github.com/conrad204/NullMap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nullmap-dark.svg"><img alt="nullMap: null-results literature review pipeline. 2nd place, HackMIT Elastic Track, team project." src="assets/card-nullmap-light.svg" width="49%"></picture></a>
 
-### Experience
-
-| Where | Role | What I did |
-| :-- | :-- | :-- |
-| **Capital One** | Data Scientist | ETL and ML pipelines over AWS and Snowflake. Feature engineering and sensitivity testing for credit policy and pilot programs. |
-| **CSAIL Julia Lab** | Undergraduate researcher | Mixed-precision GEMM, SYMM, and TRMM for GPU and parallel hardware. Algorithm design, benchmarking, refinement. |
-| **Boriskina Group** | Undergraduate researcher | Tensor-prediction models and numerical solvers for electromagnetic modes of hyperbolic metamaterials. Reusable Python data pipelines. |
-| **MIT Satellite Team** | Programmer, electrical engineer | Embedded C/C++ for CubeSat intercomponent communication on NASA F Prime. |
-| **FIRST Robotics** | Team captain, CAD captain | Led 45+ students through design, manufacturing, sensors, and strategy. Qualified for Worlds. Engineering Inspiration Award (2024). |
-
 ### Activity
 
 <div align="center">
