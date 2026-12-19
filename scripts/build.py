@@ -33,7 +33,7 @@ def svg(w, h, body, title):
 # ---------------------------------------------------------------- header
 HEADER = dict(
     name="Gabe Harris",
-    sub="Mathematics with Computing  /  MIT  /  Class of 2030",
+    sub="Mathematics with Computing  /  MIT",
     tags=["numerical linear algebra", "GPU computing", "ML for physical systems", "embedded systems"],
 )
 
@@ -60,7 +60,7 @@ ABOUT = [
     ("research", "CSAIL Julia Lab  +  Boriskina Group (META Lab)"),
     ("focus", "numerical linear algebra, GPU computing, scientific ML"),
     ("systems", "MIT Satellite Team, NASA F Prime, embedded C/C++"),
-    ("industry", "Data Analyst & Engineer, Capital One"),
+    ("industry", "Data Scientist, Capital One"),
     ("languages", "Python, C++, C, Julia, SQL, TypeScript, MATLAB"),
     ("tools", "PyTorch, CUDA, OpenCV, FastAPI, Elasticsearch, AWS"),
     ("recognition", "HackMIT 2026 2nd place (team), AFROTC scholar, National Merit"),
@@ -91,11 +91,11 @@ def about(c):
 CARDS = {
     "julialab": dict(
         title="CSAIL Julia Lab",
-        lines=["Mixed-precision SVD and matrix multiplication",
-               "for GPU and massively parallel hardware",
-               "(CUDA, ROCm, oneAPI). Benchmarking suite planned."],
+        lines=["Mixed-precision GEMM, SYMM, and TRMM for GPU",
+               "and massively parallel hardware (CUDA, ROCm,",
+               "oneAPI). Contributing kernels to NextLA.jl."],
         tags=["Julia", "C/C++", "CUDA"],
-        alt="CSAIL Julia Lab: mixed-precision SVD and matrix multiplication for GPU and massively parallel hardware.",
+        alt="CSAIL Julia Lab: mixed-precision GEMM, SYMM, and TRMM for GPU and massively parallel hardware, contributed to NextLA.jl.",
     ),
     "metalab": dict(
         title="META Lab, Boriskina Group",
